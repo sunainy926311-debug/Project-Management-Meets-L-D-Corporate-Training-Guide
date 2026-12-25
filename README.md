@@ -30,6 +30,7 @@ This campaign centers on a personal-brand Learning & Development (L&D) initiativ
 * **Assets Included in This Repository:**
   * Final 7-slide PDF Carousel
   * High-definition slide creatives
+## LinkedIn URL: https://www.linkedin.com/feed/update/urn:li:activity:7542101007774937088/ 
   * Screenshot/proof of the live LinkedIn post
 
 ## 6. Expected Outcomes
