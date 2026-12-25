@@ -31,7 +31,9 @@ This campaign centers on a personal-brand Learning & Development (L&D) initiativ
   * Final 7-slide PDF Carousel
   * High-definition slide creatives
 ## LinkedIn URL: https://www.linkedin.com/feed/update/urn:li:activity:7542101007774937088/ 
-  * Screenshot/proof of the live LinkedIn post
+  * Screenshot/proof of the live LinkedIn post-
+    <img width="326" height="435" alt="image" src="https://github.com/user-attachments/assets/1c40b0c5-2d7c-40d2-b5aa-93694eb874c1" />
+
 
 ## 6. Expected Outcomes
 * Higher profile visibility and impressions among HR and L&D professionals.
